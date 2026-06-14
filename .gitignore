@@ -1,0 +1,17 @@
+# Source inbox and local-only holding areas
+_inbox/
+raw_private_do_not_upload/
+
+# Ignore archive contents but keep its explanatory README
+archive_do_not_upload/*
+!archive_do_not_upload/README.md
+
+# Secrets and environment files
+.env
+.env.*
+*.env
+
+# Notebook and Python noise
+.ipynb_checkpoints/
+__pycache__/
+*.pyc

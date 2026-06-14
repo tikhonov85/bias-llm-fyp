@@ -1,0 +1,10 @@
+jupyter
+datasets
+matplotlib
+numpy
+openai
+openpyxl
+pandas
+python-dotenv
+together
+tqdm
